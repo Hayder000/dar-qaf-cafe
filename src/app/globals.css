@@ -1,0 +1,108 @@
+@import 'tailwindcss';
+
+:root {
+  --stone-canvas: #f4f6f2;
+  --stone-surface: #e8ece4;
+  --stone-elevated: #fbfcf9;
+  --stone-border: #cfd8cc;
+  --ink-roast: #171f1b;
+  --ink-muted: #4b5850;
+  --olive-press: #2f4f39;
+  --olive-hover: #233c2b;
+  --olive-soft: #e3ebe3;
+  --brass-kettle: #8a5b19;
+  --brass-tint: #f5efe2;
+  --brass-border: #d8c7a8;
+  --radius-editorial: 4px;
+}
+
+@theme inline {
+  --color-canvas: var(--stone-canvas);
+  --color-surface: var(--stone-surface);
+  --color-elevated: var(--stone-elevated);
+  --color-border-stone: var(--stone-border);
+  --color-ink: var(--ink-roast);
+  --color-muted: var(--ink-muted);
+  --color-olive: var(--olive-press);
+  --color-olive-hover: var(--olive-hover);
+  --color-olive-soft: var(--olive-soft);
+  --color-brass: var(--brass-kettle);
+  --color-brass-tint: var(--brass-tint);
+  --color-brass-border: var(--brass-border);
+}
+
+html {
+  background-color: var(--stone-canvas);
+  color: var(--ink-roast);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--stone-canvas);
+  color: var(--ink-roast);
+  font-feature-settings:
+    'kern' 1,
+    'liga' 1;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+html[dir='rtl'] body {
+  font-family: var(--font-arabic-sans), system-ui, sans-serif;
+  line-height: 1.8;
+}
+
+html[dir='ltr'] body {
+  font-family: var(--font-latin-sans), system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+.font-display {
+  font-weight: 600;
+}
+
+html[dir='rtl'] .font-display {
+  font-family: var(--font-arabic-display), var(--font-arabic-sans), serif;
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+
+html[dir='ltr'] .font-display {
+  font-family: var(--font-latin-display), Georgia, serif;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+/* Never apply uppercase or letter-spacing to Arabic script */
+html[dir='rtl'] * {
+  letter-spacing: 0 !important;
+}
+
+/* Subtle architectural limestone grain */
+.stone-texture {
+  background-image: radial-gradient(
+    rgba(23, 31, 27, 0.035) 0.75px,
+    transparent 0.75px
+  );
+  background-size: 18px 18px;
+}
+
+/* Focus ring compliant with WCAG 2.2 */
+:focus-visible {
+  outline: 2px solid var(--brass-kettle);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
