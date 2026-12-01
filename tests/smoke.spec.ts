@@ -137,4 +137,25 @@ test.describe('Dar Qaf Café smoke flow', () => {
     await dialog.getByRole('button', { name: 'Close preview' }).click();
     await expect(dialog).toBeHidden();
   });
+
+  test('Mobile navigation from scrolled menu resets scroll to top cleanly', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goto('/ar/menu/');
+    await page.evaluate(() => window.scrollTo(0, 1400));
+    await expect
+      .poll(() => page.evaluate(() => window.scrollY))
+      .toBeGreaterThan(800);
+
+    await page.getByRole('button', { name: 'فتح قائمة التنقل' }).click();
+    const dialog = page.getByRole('dialog');
+    await expect(dialog).toBeVisible();
+    await dialog.getByRole('link', { name: 'قصتنا' }).click();
+    await page.waitForURL('**/ar/story/');
+    await expect(dialog).toBeHidden();
+
+    const finalScrollY = await page.evaluate(() => window.scrollY);
+    expect(finalScrollY).toBe(0);
+  });
 });

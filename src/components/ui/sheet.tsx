@@ -33,7 +33,7 @@ interface SheetContentProps extends React.ComponentPropsWithoutRef<
 export const SheetContent = React.forwardRef<
   React.ComponentRef<typeof DialogPrimitive.Content>,
   SheetContentProps
->(({ className, children, closeLabel, ...props }, ref) => {
+>(({ className, children, closeLabel, onCloseAutoFocus, ...props }, ref) => {
   const open = React.useContext(SheetOpenContext);
   const locale = useLocale();
   const isRtl = locale === 'ar';
@@ -53,7 +53,18 @@ export const SheetContent = React.forwardRef<
             />
           </DialogPrimitive.Overlay>
 
-          <DialogPrimitive.Content ref={ref} forceMount asChild {...props}>
+          <DialogPrimitive.Content
+            ref={ref}
+            forceMount
+            asChild
+            onCloseAutoFocus={(event) => {
+              onCloseAutoFocus?.(event);
+              if (!event.defaultPrevented) {
+                event.preventDefault();
+              }
+            }}
+            {...props}
+          >
             <motion.div
               initial={{ x: hiddenX }}
               animate={{ x: 0 }}

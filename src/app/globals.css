@@ -34,7 +34,6 @@
 html {
   background-color: var(--stone-canvas);
   color: var(--ink-roast);
-  scroll-behavior: smooth;
 }
 
 body {
