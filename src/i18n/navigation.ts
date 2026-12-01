@@ -12,8 +12,12 @@ const {
 
 type IntlLinkProps = React.ComponentProps<typeof IntlLink>;
 
-export function Link({ prefetch = false, ...props }: IntlLinkProps) {
-  return React.createElement(IntlLink, { prefetch, ...props });
+export function Link({
+  prefetch = false,
+  scroll = false,
+  ...props
+}: IntlLinkProps) {
+  return React.createElement(IntlLink, { prefetch, scroll, ...props });
 }
 
 export { redirect, usePathname, useRouter, getPathname };

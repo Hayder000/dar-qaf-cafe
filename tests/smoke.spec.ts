@@ -155,7 +155,6 @@ test.describe('Dar Qaf Café smoke flow', () => {
     await page.waitForURL('**/ar/story/');
     await expect(dialog).toBeHidden();
 
-    const finalScrollY = await page.evaluate(() => window.scrollY);
-    expect(finalScrollY).toBe(0);
+    await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0);
   });
 });
