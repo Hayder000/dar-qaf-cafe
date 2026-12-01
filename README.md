@@ -65,4 +65,4 @@ Set the build command to `pnpm build` and output directory to `out`. Optional en
 
 ## Images
 
-All photos in `public/images/` (`hero-courtyard.jpg`, `espresso-bar.jpg`, `manual-pourover.jpg`, `cardamom-coldbrew.jpg`, `pistachio-pastry.jpg`, `roastery-beans.jpg`) were generated locally and stored in the repository.
+All 15 photos in `public/images/` were generated locally for the menu, story, hero, and gallery and stored directly in the repository.

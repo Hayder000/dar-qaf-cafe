@@ -44,6 +44,20 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     },
   },
   {
+    id: 'kalita-yemen-brew',
+    category: 'craft',
+    src: '/images/yemen-kalita.jpg',
+    aspect: 'square',
+    alt: {
+      ar: 'تحضير قهوة حراز اليمنية على أداة كاليتا ويف الخزفية',
+      en: 'Yemen Haraz coffee brewing through a ceramic Kalita Wave dripper',
+    },
+    caption: {
+      ar: 'تحضير قهوة حراز اليمنية بالتجفيف الطبيعي على كاليتا ويف',
+      en: 'Natural Yemen Haraz brewed on Kalita Wave',
+    },
+  },
+  {
     id: 'roastery-tray',
     category: 'craft',
     src: '/images/roastery-beans.jpg',
@@ -55,6 +69,20 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     caption: {
       ar: 'تبريد دفعة تحميص يوم الأحد قبل التعبئة اليدوية',
       en: 'Sunday morning roast batch cooling prior to hand-bagging',
+    },
+  },
+  {
+    id: 'flat-white-stoneware',
+    category: 'pours',
+    src: '/images/flat-white-cup.jpg',
+    aspect: 'square',
+    alt: {
+      ar: 'فنجان فلات وايت في كوب خزفي أخضر على طاولة من حجر عمّان',
+      en: 'Sage stoneware flat white cup with rosetta art on Amman limestone',
+    },
+    caption: {
+      ar: 'فلات وايت الدوار الأول في خزف دار قاف الأخضر',
+      en: 'First Circle flat white poured into sage stoneware',
     },
   },
   {
@@ -72,17 +100,31 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     },
   },
   {
-    id: 'morning-bake-plate',
+    id: 'hibiscus-courtyard-glass',
     category: 'pours',
-    src: '/images/pistachio-pastry.jpg',
-    aspect: 'landscape',
+    src: '/images/hibiscus-cooler.jpg',
+    aspect: 'portrait',
     alt: {
-      ar: 'لفافة الهيل والفستق الحلبي وكيكة زيت الزيتون والتين على صحن خزفي',
-      en: 'Cardamom pistachio morning knot and olive oil fig cake on stoneware',
+      ar: 'كأس كركديه مثلج بالتمر الهندي والنعناع أمام الأقواس الحجرية',
+      en: 'Chilled hibiscus and tamarind cooler in the arched courtyard',
     },
     caption: {
-      ar: 'مخبوزات الصباح اليومية بالهيل والفستق وزيت زيتون عجلون',
-      en: 'Daily morning bakes with Aleppo pistachio and Ajloun olive oil',
+      ar: 'كركديه التمر الهندي والنعناع البلدي في الحوش',
+      en: 'Hibiscus, tamarind, and garden mint cooler in the courtyard',
+    },
+  },
+  {
+    id: 'morning-bake-plate',
+    category: 'pours',
+    src: '/images/zaatar-croissant.jpg',
+    aspect: 'landscape',
+    alt: {
+      ar: 'كرواسون الزعتر البلدي مع اللبنة وزيت الزيتون على الحجر',
+      en: 'Laminated wild zaatar croissant served beside strained labneh',
+    },
+    caption: {
+      ar: 'كرواسون الزعتر الأردني واللبنة الطازجة كل صباح',
+      en: 'Jordanian wild zaatar croissant and labneh baked each morning',
     },
   },
 ];

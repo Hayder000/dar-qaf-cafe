@@ -1,7 +1,7 @@
-import { MessageCircle } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import type { AppLocale } from '@/i18n/routing';
+import { HomeOrderCta } from '@/components/home/home-order-cta';
 import { Reveal } from '@/components/motion/reveal';
 import { buttonVariants } from '@/components/ui/button';
 import { GALLERY_PHOTOS } from '@/data/gallery';
@@ -109,16 +109,7 @@ export function StoryVignette() {
                 {t('whatsappBandBody')}
               </p>
             </div>
-            <Link
-              href="/contact"
-              className={cn(
-                buttonVariants({ variant: 'primary', size: 'lg' }),
-                'shrink-0'
-              )}
-            >
-              <MessageCircle className="h-4 w-4" aria-hidden="true" />
-              <span>{t('whatsappBandCta')}</span>
-            </Link>
+            <HomeOrderCta />
           </div>
         </div>
       </section>

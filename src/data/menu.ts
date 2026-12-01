@@ -76,10 +76,10 @@ export const MENU_ITEMS: MenuItem[] = [
     ],
     featured: false,
     available: true,
-    image: '/images/hero-courtyard.jpg',
+    image: '/images/flat-white-cup.jpg',
     imageAlt: {
       ar: 'فنجان فلات وايت في الحوش الحجري لدار قاف',
-      en: 'Flat white cup on a limestone courtyard table at Dar Qaf',
+      en: 'Flat white cup on a limestone table at Dar Qaf',
     },
   },
   {
@@ -102,7 +102,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['vegan', 'dairy-free', 'gluten-free', 'decaf'],
     featured: false,
     available: true,
-    image: '/images/espresso-bar.jpg',
+    image: '/images/decaf-oat-latte.jpg',
     imageAlt: {
       ar: 'تحضير لاتيه منزوع الكافيين في دار قاف',
       en: 'Decaf oat latte service at Dar Qaf espresso bar',
@@ -166,7 +166,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['vegan', 'dairy-free', 'gluten-free'],
     featured: false,
     available: true,
-    image: '/images/manual-pourover.jpg',
+    image: '/images/yemen-kalita.jpg',
     imageAlt: {
       ar: 'ترشيح قهوة حراز اليمنية يدوياً',
       en: 'Manual pour-over of Yemen Haraz coffee',
@@ -192,7 +192,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['vegan', 'dairy-free', 'gluten-free', 'caffeine-free'],
     featured: false,
     available: true,
-    image: '/images/hero-courtyard.jpg',
+    image: '/images/rose-sage-tea.jpg',
     imageAlt: {
       ar: 'منقوع أعشاب دافئ في الحوش العمّاني',
       en: 'Warm herbal infusion served in the stone courtyard',
@@ -244,7 +244,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['vegan', 'dairy-free', 'gluten-free'],
     featured: false,
     available: true,
-    image: '/images/cardamom-coldbrew.jpg',
+    image: '/images/cascara-coldbrew.jpg',
     imageAlt: {
       ar: 'مشروب كولد برو بارد في دار قاف',
       en: 'Chilled 18-hour cascara cold brew glass',
@@ -270,7 +270,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['vegan', 'dairy-free', 'gluten-free', 'caffeine-free'],
     featured: false,
     available: true,
-    image: '/images/cardamom-coldbrew.jpg',
+    image: '/images/hibiscus-cooler.jpg',
     imageAlt: {
       ar: 'كركديه مثلج منعش خالٍ من الكافيين',
       en: 'Chilled botanical hibiscus cooler on limestone',
@@ -322,7 +322,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: ['vegan', 'dairy-free', 'gluten-free', 'caffeine-free'],
     featured: false,
     available: true,
-    image: '/images/pistachio-pastry.jpg',
+    image: '/images/olive-fig-cake.jpg',
     imageAlt: {
       ar: 'شريحة كيكة زيت الزيتون والتين خالية من الغلوتين والألبان',
       en: 'Slice of olive oil and fig almond cake on ceramic plate',
@@ -348,7 +348,7 @@ export const MENU_ITEMS: MenuItem[] = [
     dietary: [],
     featured: false,
     available: true,
-    image: '/images/pistachio-pastry.jpg',
+    image: '/images/zaatar-croissant.jpg',
     imageAlt: {
       ar: 'معجنات طازجة بالزعتر من مخبز دار قاف',
       en: 'Morning zaatar bakery pastry from Dar Qaf',
@@ -429,7 +429,7 @@ export const MENU_ITEMS: MenuItem[] = [
     ],
     featured: false,
     available: true,
-    image: '/images/roastery-beans.jpg',
+    image: '/images/ethiopia-guji-bag.jpg',
     imageAlt: {
       ar: 'أكياس حبوب القهوة المختصة من محمصة دار قاف',
       en: 'Single-origin specialty roasted coffee beans at Dar Qaf',

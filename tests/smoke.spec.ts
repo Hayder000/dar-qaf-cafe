@@ -18,8 +18,8 @@ test.describe('Dar Qaf Café smoke flow', () => {
     );
     expect(overflowAr).toBe(false);
 
-    // 2. Navigate to Menu and test dietary + search filtering
-    await page.getByRole('link', { name: 'القائمة' }).first().click();
+    // Verify empty-basket Home CTA routes to Menu instead of empty checkout
+    await page.getByRole('link', { name: 'جهّز طلبك الآن' }).click();
     await page.waitForURL('**/ar/menu/');
 
     // Measure desktop nav x position before adding 10 items
@@ -156,5 +156,29 @@ test.describe('Dar Qaf Café smoke flow', () => {
     await expect(dialog).toBeHidden();
 
     await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0);
+
+    // Confirm narrow iPhone cart item rows do not clip title behind stepper
+    await page.goto('/en/menu/');
+    await page.getByRole('button', { name: 'Add to order' }).first().click();
+    await page.goto('/en/contact/');
+    const itemTitleBox = await page
+      .getByText('Green Cardamom Cortado')
+      .first()
+      .boundingBox();
+    const decreaseBtnBox = await page
+      .getByRole('button', {
+        name: /Decrease quantity: Green Cardamom Cortado/,
+      })
+      .first()
+      .boundingBox();
+    expect(itemTitleBox).not.toBeNull();
+    expect(decreaseBtnBox).not.toBeNull();
+    const separatedVertically =
+      (itemTitleBox?.y ?? 0) + (itemTitleBox?.height ?? 0) <=
+      (decreaseBtnBox?.y ?? 0) + 1;
+    const separatedHorizontally =
+      (itemTitleBox?.x ?? 0) + (itemTitleBox?.width ?? 0) <=
+      (decreaseBtnBox?.x ?? 0) + 1;
+    expect(separatedVertically || separatedHorizontally).toBe(true);
   });
 });
