@@ -40,7 +40,7 @@ export function MenuCard({ item }: MenuCardProps) {
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -6 }}
-      transition={{ duration: 0.42, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.5, ease: [0.25, 0.1, 0.25, 1] }}
       className="group border-border-stone bg-elevated hover:border-ink/25 flex flex-col gap-4 rounded-[4px] border p-4 transition-colors sm:flex-row sm:items-stretch sm:gap-6 sm:p-5"
     >
       <div className="border-border-stone bg-surface w-full shrink-0 overflow-hidden rounded-[2px] border sm:w-44 md:w-48">

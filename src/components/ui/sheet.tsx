@@ -48,17 +48,20 @@ export const SheetContent = React.forwardRef<
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: 0.55, ease: [0.25, 0.1, 0.25, 1] }}
               className="bg-ink/45 fixed inset-0 z-50 backdrop-blur-[2px]"
             />
           </DialogPrimitive.Overlay>
 
           <DialogPrimitive.Content ref={ref} forceMount asChild {...props}>
             <motion.div
-              initial={{ x: hiddenX, opacity: 0.96 }}
-              animate={{ x: 0, opacity: 1 }}
-              exit={{ x: hiddenX, opacity: 0.96 }}
-              transition={{ duration: 0.52, ease: [0.22, 1, 0.36, 1] }}
+              initial={{ x: hiddenX }}
+              animate={{ x: 0 }}
+              exit={{ x: hiddenX }}
+              transition={{
+                duration: 0.72,
+                ease: [0.32, 0.72, 0, 1],
+              }}
               className={cn(
                 'border-border-stone bg-canvas fixed inset-y-0 end-0 z-50 flex h-full w-full max-w-md flex-col border-s p-6 shadow-xl focus:outline-none',
                 className

@@ -86,7 +86,7 @@ export function SiteHeader() {
                 {active ? (
                   <motion.span
                     layoutId="header-active-underline"
-                    transition={{ duration: 0.44, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.55, ease: [0.32, 0.72, 0, 1] }}
                     aria-hidden="true"
                     className="bg-olive absolute inset-x-3.5 bottom-1.5 h-[2px]"
                   />
@@ -129,23 +129,33 @@ export function SiteHeader() {
               </SheetHeader>
 
               <nav aria-label="Mobile" className="mt-6 flex flex-col gap-1.5">
-                {NAV_ITEMS.map((item) => {
+                {NAV_ITEMS.map((item, idx) => {
                   const active = isActive(item.href);
                   return (
-                    <Link
+                    <motion.div
                       key={item.key}
-                      href={item.href}
-                      onClick={() => setMobileOpen(false)}
-                      aria-current={active ? 'page' : undefined}
-                      className={cn(
-                        'flex min-h-[48px] items-center justify-between rounded-[4px] px-3.5 text-base font-medium transition-colors',
-                        active
-                          ? 'bg-olive-soft text-olive'
-                          : 'text-ink hover:bg-surface'
-                      )}
+                      initial={{ opacity: 0, y: 8 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{
+                        duration: 0.48,
+                        delay: 0.14 + idx * 0.055,
+                        ease: [0.25, 0.1, 0.25, 1],
+                      }}
                     >
-                      <span>{tNav(item.key)}</span>
-                    </Link>
+                      <Link
+                        href={item.href}
+                        onClick={() => setMobileOpen(false)}
+                        aria-current={active ? 'page' : undefined}
+                        className={cn(
+                          'flex min-h-[48px] items-center justify-between rounded-[4px] px-3.5 text-base font-medium transition-colors',
+                          active
+                            ? 'bg-olive-soft text-olive'
+                            : 'text-ink hover:bg-surface'
+                        )}
+                      >
+                        <span>{tNav(item.key)}</span>
+                      </Link>
+                    </motion.div>
                   );
                 })}
               </nav>

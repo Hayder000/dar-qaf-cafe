@@ -117,7 +117,7 @@ export function GalleryGrid() {
               {active ? (
                 <motion.span
                   layoutId="gallery-filter-pill"
-                  transition={{ duration: 0.44, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ duration: 0.55, ease: [0.32, 0.72, 0, 1] }}
                   className="bg-olive absolute inset-0 rounded-[4px]"
                 />
               ) : null}
@@ -138,7 +138,7 @@ export function GalleryGrid() {
                 initial={{ opacity: 0, scale: 0.97 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.97 }}
-                transition={{ duration: 0.46, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.55, ease: [0.25, 0.1, 0.25, 1] }}
                 className={cn(
                   'group border-border-stone bg-elevated overflow-hidden rounded-[4px] border p-2.5',
                   isLead ? 'md:col-span-2' : ''
@@ -192,7 +192,7 @@ export function GalleryGrid() {
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
-                  transition={{ duration: 0.38, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ duration: 0.48, ease: [0.25, 0.1, 0.25, 1] }}
                   className="bg-ink/85 fixed inset-0 z-50 backdrop-blur-sm"
                 />
               </DialogPrimitive.Overlay>
@@ -201,7 +201,7 @@ export function GalleryGrid() {
                   initial={{ opacity: 0, scale: 0.95 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.96 }}
-                  transition={{ duration: 0.46, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ duration: 0.55, ease: [0.25, 0.1, 0.25, 1] }}
                   className="fixed inset-0 z-50 flex items-center justify-center p-4 focus:outline-none sm:p-8"
                 >
                   <div className="border-canvas/20 bg-ink text-canvas relative flex w-full max-w-4xl flex-col gap-3 rounded-[4px] border p-3 shadow-2xl sm:p-4">
@@ -231,8 +231,8 @@ export function GalleryGrid() {
                           animate="center"
                           exit="exit"
                           transition={{
-                            duration: 0.42,
-                            ease: [0.22, 1, 0.36, 1],
+                            duration: 0.52,
+                            ease: [0.25, 0.1, 0.25, 1],
                           }}
                           src={activePhoto.src}
                           alt={activePhoto.alt[locale]}

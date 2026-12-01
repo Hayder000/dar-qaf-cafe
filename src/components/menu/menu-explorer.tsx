@@ -124,7 +124,7 @@ export function MenuExplorer() {
                 {active ? (
                   <motion.span
                     layoutId="menu-category-pill"
-                    transition={{ duration: 0.44, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ duration: 0.55, ease: [0.32, 0.72, 0, 1] }}
                     className="bg-olive absolute inset-0 rounded-[4px]"
                   />
                 ) : null}
@@ -247,7 +247,7 @@ export function MenuExplorer() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 20 }}
-            transition={{ duration: 0.42, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.52, ease: [0.32, 0.72, 0, 1] }}
             className="pointer-events-none sticky bottom-4 z-30 mt-10 flex justify-center"
           >
             <div className="border-olive/30 bg-ink text-canvas pointer-events-auto flex w-full max-w-md items-center justify-between gap-4 rounded-[4px] border px-4 py-3 shadow-lg">
