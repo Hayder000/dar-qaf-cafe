@@ -28,6 +28,13 @@ export async function generateMetadata({
 
   return {
     metadataBase: new URL(CAFE_INFO.siteUrl),
+    icons: {
+      icon: [
+        { url: '/icon.svg', type: 'image/svg+xml' },
+        { url: '/favicon-32.png', type: 'image/png', sizes: '32x32' },
+      ],
+      apple: [{ url: '/apple-touch-icon.png', sizes: '180x180' }],
+    },
     title:
       resolvedLocale === 'ar'
         ? 'دار قاف | مقهى ومحمصة قهوة مختصة في جبل عمّان'

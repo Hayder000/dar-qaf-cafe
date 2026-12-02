@@ -6,6 +6,13 @@ export const metadata: Metadata = {
   title: 'دار قاف | Dar Qaf, Jabal Amman',
   description:
     'محمصة ومقهى مختص في جبل عمّان | Specialty Café & Micro-Roastery in Jabal Amman',
+  icons: {
+    icon: [
+      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/favicon-32.png', type: 'image/png', sizes: '32x32' },
+    ],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180' }],
+  },
 };
 
 export default function RootEntryLayout({
